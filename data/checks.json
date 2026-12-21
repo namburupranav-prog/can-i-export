@@ -1,0 +1,135 @@
+{
+  "captured_on": "2026-12-21",
+  "finding_values": {
+    "required": "you must do this",
+    "conditional": "applies in the stated case",
+    "check": "this tool could not settle it; a person has to",
+    "info": "background, no action implied"
+  },
+  "checks": [
+    {
+      "id": "rice-inspection-eu",
+      "topic": "Inspection certificate",
+      "finding": "required",
+      "applies": {"hs": ["1006"], "countries": ["EU", "GB", "IS", "LI", "NO", "CH"]},
+      "statement": "A Certificate of Inspection from the Export Inspection Council or an Export Inspection Agency is required for rice exported to EU member states, the UK, Iceland, Liechtenstein, Norway and Switzerland.",
+      "basis": "DGFT Notification 47/2026-27 dated 9 November 2026, amending Notification 07/2026-27 dated 10 April 2026.",
+      "source": "dgft-47-2026-27",
+      "note": "Under the same notification the certificate is not mandatory for European countries outside that list until 1 April 2027."
+    },
+    {
+      "id": "rice-qci-nonbasmati",
+      "topic": "Inspection regime",
+      "finding": "conditional",
+      "applies": {"hs": ["1006"], "countries": "all"},
+      "statement": "If the goods are non-basmati rice, they can be exported only from an establishment approved by an Export Inspection Agency under the Food Safety Management System route, or after consignment-wise inspection and certification by an EIA.",
+      "basis": "Export of Non-Basmati Rice (Quality Control and Inspection) Rules, 2026, S.O. 6693(E) dated 7 December 2026, in force on publication in the Official Gazette.",
+      "source": "qci-rice-2026",
+      "note": "Applies to non-basmati rice, meaning rice other than varieties notified as basmati under the Seeds Act, 1966. If your goods are basmati these Rules do not apply. Read the commencement date and any transition with your Export Inspection Agency."
+    },
+    {
+      "id": "rice-basmati-definition",
+      "topic": "Basmati status",
+      "finding": "info",
+      "applies": {"hs": ["100630"], "countries": "all"},
+      "statement": "Whether your consignment is basmati depends on the varieties notified as basmati under the Seeds Act, 1966, not on the description on the invoice. A non-basmati variety shipped under a basmati description is still non-basmati for the inspection rules.",
+      "basis": "Definition of non-basmati rice in the Export of Non-Basmati Rice (Quality Control and Inspection) Rules, 2026, rule 2.",
+      "source": "qci-rice-2026"
+    },
+    {
+      "id": "rice-apeda",
+      "topic": "Product authority",
+      "finding": "check",
+      "applies": {"hs": ["1006"], "countries": "all"},
+      "statement": "APEDA is the authority for cereal and cereal products, and basmati rice is in the Second Schedule to the APEDA Act. Confirm the registration you need before you quote.",
+      "basis": "APEDA product categories page, read 21 December 2026.",
+      "source": "apeda-products",
+      "note": "This tool does not assert that an APEDA registration-cum-membership certificate is compulsory for your shipment; that depends on your exporter status and the scheme you claim."
+    },
+    {
+      "id": "honey-mep",
+      "topic": "Minimum export price",
+      "finding": "required",
+      "applies": {"hs": ["0409"], "countries": "all"},
+      "statement": "Natural honey (0409 00 00) carries a minimum export price of US$1400 FOB per metric tonne.",
+      "basis": "DGFT Notification 09/2026-27 dated 10 April 2026, extending Notification 52/2025-26 dated 31 December 2025.",
+      "source": "dgft-09-2026-27",
+      "expires": "2026-12-31",
+      "note": "The notification extends the MEP till 31 December 2026. After that it lapses unless extended again."
+    },
+    {
+      "id": "honey-apeda",
+      "topic": "Product authority",
+      "finding": "check",
+      "applies": {"hs": ["0409"], "countries": "all"},
+      "statement": "APEDA covers honey, jaggery and sugar products. Confirm the registration you need before you quote.",
+      "basis": "APEDA product categories page, read 21 December 2026.",
+      "source": "apeda-products"
+    },
+    {
+      "id": "pulses-edi-port",
+      "topic": "Route of export",
+      "finding": "required",
+      "applies": {"hs": ["0713"], "countries": "all"},
+      "statement": "Export must be through a Customs EDI port. Export through the non-EDI land customs stations on the Indo-Bangladesh and Indo-Nepal border is allowed only if the quantity is registered with DGFT.",
+      "basis": "Schedule-II, chapter 7, Policy Condition 1 (page 76 of the harmonised text).",
+      "source": "sched2"
+    },
+    {
+      "id": "pulses-organic",
+      "topic": "Organic consignments",
+      "finding": "conditional",
+      "applies": {"hs": ["0713"], "countries": "all"},
+      "statement": "Organic pulses and lentils must be certified by APEDA as organic, the export contract must be registered with APEDA New Delhi before shipment, and they can leave only from Customs EDI ports.",
+      "basis": "Schedule-II, chapter 7, Export Licensing Note 2 (page 76 of the harmonised text).",
+      "source": "sched2"
+    },
+    {
+      "id": "pulses-rcmc",
+      "topic": "Product authority",
+      "finding": "check",
+      "applies": {"hs": ["0713"], "countries": "all"},
+      "statement": "Pulses are not in APEDA's published list of scheduled products, so APEDA is not the obvious registration route. The sources read for this tool do not name the registration-cum-membership certificate issuer for pulses. Ask DGFT or your customs broker which one you need.",
+      "basis": "APEDA product categories page, read 21 December 2026.",
+      "source": "apeda-products",
+      "note": "Several trade guides say APEDA issues the RCMC for cereals and pulses. APEDA's own list of scheduled products does not name pulses, so this tool does not assert either way."
+    },
+    {
+      "id": "scomet-agro",
+      "topic": "SCOMET",
+      "finding": "info",
+      "applies": {"chapters": [[1, 24]], "countries": "all"},
+      "statement": "Agricultural goods in chapters 1 to 24 are outside the SCOMET categories. Nothing in this tool's SCOMET source references these chapters. Check Appendix 3 yourself if the consignment also contains a chemical, electronic, aerospace or marine item.",
+      "basis": "SCOMET list 2025 (as on 23 September 2025), 377 pages, searched for the relevant HS codes.",
+      "source": "scomet-2025"
+    },
+    {
+      "id": "scomet-8481",
+      "topic": "SCOMET",
+      "finding": "info",
+      "applies": {"hs": ["8481"], "countries": "all"},
+      "statement": "No entry in the SCOMET list (2025) references ITC(HS) 8481, so valves under this heading are not SCOMET items.",
+      "basis": "SCOMET list 2025 (as on 23 September 2025), searched for 8481.",
+      "source": "scomet-2025",
+      "note": "SCOMET entries are keyed to the list's own category codes, not only to HS codes. If the valve is part of a nuclear, missile, or chemical-weapons-related assembly, check Appendix 3 directly."
+    },
+    {
+      "id": "sugar-policy-unverified",
+      "topic": "Export policy change",
+      "finding": "check",
+      "applies": {"hs": ["1701"], "countries": "all"},
+      "statement": "Sugar export policy moved during 2026: DGFT Notification 16/2026-27 of 13 May 2026 is reported to have changed sugar from Restricted to Prohibited until September 2026 or further orders. This tool has not read that notification, so treat the policy row above as out of date for sugar and check DGFT.",
+      "basis": "Trade summary checked 8 December 2026; the notification itself was not read.",
+      "source": "exportvidhi-wheat-sugar"
+    },
+    {
+      "id": "destination-generic",
+      "topic": "Destination requirements",
+      "finding": "check",
+      "applies": {"hs": [], "countries": "all"},
+      "statement": "This tool carries India's side of the checklist. What the destination requires - food-safety registration, phytosanitary certificate, labelling, pesticide residue limits - is set by the importing country and is not in this dataset. Check the destination's food-safety or customs authority.",
+      "basis": "Scope of this tool.",
+      "source": null
+    }
+  ]
+}

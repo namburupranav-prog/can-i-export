@@ -1,0 +1,32 @@
+{
+  "about": "Policy changes verified after the base schedule was captured (15 November 2024). Each entry overrides the base row's policy word and records the notification that did it. Nothing else in the base schedule is adjusted: a notification not listed here is not reflected, so a policy row can be stale.",
+  "amendments": [
+    {
+      "codes": ["10011900"],
+      "from": "Prohibited",
+      "to": "Free",
+      "notification": "35/2026-27",
+      "date": "2026-08-24",
+      "source": "dgft-35-2026-27",
+      "item": "Durum wheat, other"
+    },
+    {
+      "codes": ["10019910"],
+      "from": "Prohibited",
+      "to": "Free",
+      "notification": "35/2026-27",
+      "date": "2026-08-24",
+      "source": "dgft-35-2026-27",
+      "item": "Wheat"
+    },
+    {
+      "codes": ["11010000"],
+      "from": "Prohibited",
+      "to": "Free",
+      "notification": "34/2026-27",
+      "date": "2026-08-24",
+      "source": "dgft-34-2026-27",
+      "item": "Wheat or meslin flour (atta, maida, semolina)"
+    }
+  ]
+}

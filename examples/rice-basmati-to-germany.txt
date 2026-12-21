@@ -1,0 +1,83 @@
+10063020   Basmati rice
+to Germany (DE) - EU member state
+
+VERDICT  ALLOWED, WITH CONDITIONS
+         the policy is Free but checks below apply
+
+     policy   Free - Schedule-II ITC(HS) p.94, base text of 2024-11-15
+
+MUST DO
+  1  Inspection certificate                                                     REQUIRED
+     A Certificate of Inspection from the Export Inspection Council or an Export
+     Inspection Agency is required for rice exported to EU member states, the UK,
+     Iceland, Liechtenstein, Norway and Switzerland.
+     Basis    DGFT Notification 47/2026-27 dated 9 November 2026, amending Notification
+              07/2026-27 dated 10 April 2026.
+     Source   Notif 47/2026-27 (2026-11-09)
+              https://apeda.gov.in/sites/default/files/dgft_notifications/Notification_47_2026_27.pdf
+              captured 2026-12-21
+     Note     Under the same notification the certificate is not mandatory for European
+              countries outside that list until 1 April 2027.
+
+MAY APPLY
+  1  Inspection regime                                                       CONDITIONAL
+     If the goods are non-basmati rice, they can be exported only from an establishment
+     approved by an Export Inspection Agency under the Food Safety Management System
+     route, or after consignment-wise inspection and certification by an EIA.
+     Basis    Export of Non-Basmati Rice (Quality Control and Inspection) Rules, 2026,
+              S.O. 6693(E) dated 7 December 2026, in force on publication in the
+              Official Gazette.
+     Source   Non-Basmati Rice QC&I Rules 2026 (2026-12-07)
+              https://taxguru.in/corporate-law/non-basmati-rice-export-quality-control-inspection-rules-2026.html
+              captured 2026-12-21
+     Note     Applies to non-basmati rice, meaning rice other than varieties notified as
+              basmati under the Seeds Act, 1966. If your goods are basmati these Rules
+              do not apply. Read the commencement date and any transition with your
+              Export Inspection Agency.
+
+OPEN QUESTIONS - this tool could not settle these
+  - Product authority: APEDA is the authority for cereal and cereal products, and
+  basmati rice is in the Second Schedule to the APEDA Act. Confirm the registration you
+  need before you quote.
+  - Destination requirements: This tool carries India's side of the checklist. What the
+  destination requires - food-safety registration, phytosanitary certificate, labelling,
+  pesticide residue limits - is set by the importing country and is not in this dataset.
+  Check the destination's food-safety or customs authority.
+
+NOTES
+  - Basmati status: Whether your consignment is basmati depends on the varieties
+  notified as basmati under the Seeds Act, 1966, not on the description on the invoice.
+  A non-basmati variety shipped under a basmati description is still non-basmati for the
+  inspection rules.
+  - SCOMET: Agricultural goods in chapters 1 to 24 are outside the SCOMET categories.
+  Nothing in this tool's SCOMET source references these chapters. Check Appendix 3
+  yourself if the consignment also contains a chemical, electronic, aerospace or marine
+  item.
+
+WARNINGS
+  * the base schedule was captured on 2024-11-15 (766 days ago); only the amendments in
+  data/amendments.json are applied
+
+SOURCES BEHIND THIS ANSWER
+  - Notif 47/2026-27: DGFT Notification 47/2026-27: amendment in export policy condition
+  under HSN 1006 (rice)
+    https://apeda.gov.in/sites/default/files/dgft_notifications/Notification_47_2026_27.pdf
+    read 2026-12-21
+  - Non-Basmati Rice QC&I Rules 2026: Export of Non-Basmati Rice (Quality Control and
+  Inspection) Rules, 2026, S.O. 6693(E)
+    https://taxguru.in/corporate-law/non-basmati-rice-export-quality-control-inspection-rules-2026.html
+    read 2026-12-21
+  - APEDA product categories: APEDA: product categories for which APEDA is mandated
+    https://apeda.gov.in/product-categories
+    read 2026-12-21
+  - SCOMET list 2025: SCOMET list, Appendix 3 to Schedule 2 of ITC(HS), 2025 edition (as
+  on 23.09.2025)
+    https://www.mea.gov.in/images/SCOMET-List-2025.pdf
+    read 2026-12-21
+  - Schedule-II ITC(HS): Schedule-II (Export Policy), ITC(HS) 2022 - harmonised text,
+  1009 pages
+    https://taxguru.in/wp-content/uploads/2024/11/Harmonisation-of-Schedule-II-Export-Policy-ITCHS-2022.pdf
+    read 2026-12-21
+
+A checking aid, not a ruling. The DGFT notification is the authority. Where this tool
+could not determine something it says so rather than guessing.

@@ -1,0 +1,36 @@
+84818030   Industrial valves (excluding pressure reducing valves, and thermostatically controlled valves)
+to United Arab Emirates (AE)
+
+VERDICT  ALLOWED AS FAR AS THIS TOOL CAN SEE
+         the policy is Free and no check in this tool's data applies
+
+     policy   Free - Schedule-II ITC(HS) p.874, base text of 2024-11-15
+
+OPEN QUESTIONS - this tool could not settle these
+  - Destination requirements: This tool carries India's side of the checklist. What the
+  destination requires - food-safety registration, phytosanitary certificate, labelling,
+  pesticide residue limits - is set by the importing country and is not in this dataset.
+  Check the destination's food-safety or customs authority.
+
+NOTES
+  - SCOMET: No entry in the SCOMET list (2025) references ITC(HS) 8481, so valves under
+  this heading are not SCOMET items.
+
+WARNINGS
+  * the policy word for 84818030 sits on a wrapped line of the source table (page 874);
+  the row was reconstructed, so confirm it in the schedule
+  * the base schedule was captured on 2024-11-15 (766 days ago); only the amendments in
+  data/amendments.json are applied
+
+SOURCES BEHIND THIS ANSWER
+  - SCOMET list 2025: SCOMET list, Appendix 3 to Schedule 2 of ITC(HS), 2025 edition (as
+  on 23.09.2025)
+    https://www.mea.gov.in/images/SCOMET-List-2025.pdf
+    read 2026-12-21
+  - Schedule-II ITC(HS): Schedule-II (Export Policy), ITC(HS) 2022 - harmonised text,
+  1009 pages
+    https://taxguru.in/wp-content/uploads/2024/11/Harmonisation-of-Schedule-II-Export-Policy-ITCHS-2022.pdf
+    read 2026-12-21
+
+A checking aid, not a ruling. The DGFT notification is the authority. Where this tool
+could not determine something it says so rather than guessing.

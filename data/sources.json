@@ -1,0 +1,85 @@
+{
+  "captured_on": "2026-12-21",
+  "sources": {
+    "sched2": {
+      "short": "Schedule-II ITC(HS)",
+      "title": "Schedule-II (Export Policy), ITC(HS) 2022 - harmonised text, 1009 pages",
+      "issuer": "Directorate General of Foreign Trade, Ministry of Commerce and Industry",
+      "document_date": "2024-11-15",
+      "url": "https://taxguru.in/wp-content/uploads/2024/11/Harmonisation-of-Schedule-II-Export-Policy-ITCHS-2022.pdf",
+      "note": "The consolidated export-policy schedule that gives the Free/Restricted/Prohibited entry for every ITC(HS) code. The copy read here is the harmonised text published 15 November 2024; DGFT's Notification 26/2026-27 (27 July 2026) realigned ITC(HS) codes with the Finance Act 2026, and those code-level changes are NOT applied in this dataset. Amendments listed in data/amendments.json are applied on top."
+    },
+    "dgft-47-2026-27": {
+      "short": "Notif 47/2026-27",
+      "title": "DGFT Notification 47/2026-27: amendment in export policy condition under HSN 1006 (rice)",
+      "issuer": "DGFT",
+      "document_date": "2026-11-09",
+      "url": "https://apeda.gov.in/sites/default/files/dgft_notifications/Notification_47_2026_27.pdf",
+      "note": "Read from the notification PDF hosted by APEDA (text layer is a scan; read by OCR and checked against the quoted text on TaxGuru)."
+    },
+    "dgft-34-2026-27": {
+      "short": "Notif 34/2026-27",
+      "title": "DGFT Notification 34/2026-27: export policy of wheat flour and related products (1101 00 00)",
+      "issuer": "DGFT",
+      "document_date": "2026-08-24",
+      "url": "https://apeda.gov.in/sites/default/files/dgft_notifications/34_2026_27_Notification.pdf",
+      "note": "Prohibited to Free, with immediate effect. Read by OCR from the APEDA-hosted PDF."
+    },
+    "dgft-35-2026-27": {
+      "short": "Notif 35/2026-27",
+      "title": "DGFT Notification 35/2026-27: export policy of wheat (1001 19 00, 1001 99 10)",
+      "issuer": "DGFT",
+      "document_date": "2026-08-24",
+      "url": "https://apeda.gov.in/sites/default/files/dgft_notifications/35_2026_27_Notification.pdf",
+      "note": "Prohibited to Free, with immediate effect. Read by OCR from the APEDA-hosted PDF."
+    },
+    "dgft-09-2026-27": {
+      "short": "Notif 09/2026-27",
+      "title": "DGFT Notification 09/2026-27: extension of the minimum export price on natural honey (0409 00 00)",
+      "issuer": "DGFT",
+      "document_date": "2026-04-10",
+      "url": "https://apeda.gov.in/sites/default/files/dgft_notifications/Notification_09.pdf",
+      "note": "MEP of US$1400 FOB per metric tonne extended till 31 December 2026. Read by OCR from the APEDA-hosted PDF."
+    },
+    "qci-rice-2026": {
+      "short": "Non-Basmati Rice QC&I Rules 2026",
+      "title": "Export of Non-Basmati Rice (Quality Control and Inspection) Rules, 2026, S.O. 6693(E)",
+      "issuer": "Ministry of Commerce and Industry, Department of Commerce",
+      "document_date": "2026-12-07",
+      "url": "https://taxguru.in/corporate-law/non-basmati-rice-export-quality-control-inspection-rules-2026.html",
+      "note": "Made under section 17 of the Export (Quality Control and Inspection) Act, 1963; in force on publication in the Official Gazette. Gazette dated 9 December 2026, listed as published 11 December 2026. Full text read on TaxGuru; the Hindi gazette text was also seen on policyindex.ai. Check the commencement date and any transition with your Export Inspection Agency."
+    },
+    "apeda-products": {
+      "short": "APEDA product categories",
+      "title": "APEDA: product categories for which APEDA is mandated",
+      "issuer": "APEDA",
+      "document_date": null,
+      "url": "https://apeda.gov.in/product-categories",
+      "note": "Read 21 December 2026. Lists cereal and cereal products, honey/jaggery/sugar products, groundnuts, guar gum and others; states that basmati rice is in the Second Schedule to the APEDA Act. Pulses are not in this list."
+    },
+    "scomet-2025": {
+      "short": "SCOMET list 2025",
+      "title": "SCOMET list, Appendix 3 to Schedule 2 of ITC(HS), 2025 edition (as on 23.09.2025)",
+      "issuer": "DGFT",
+      "document_date": "2025-09-23",
+      "url": "https://www.mea.gov.in/images/SCOMET-List-2025.pdf",
+      "note": "377 pages. Searched for the strings 1006, 0713 and 8481: no entry in the list references them. SCOMET controls are keyed to the list's own category codes, so a code not appearing is not by itself a clearance for a dual-use item."
+    },
+    "exportvidhi-wheat-sugar": {
+      "short": "Exportvidhi summary",
+      "title": "Wheat, sugar and pulses export from India: is it allowed now? (December 2026)",
+      "issuer": "exportvidhi.com (secondary source)",
+      "document_date": "2026-12-08",
+      "url": "https://exportvidhi.com/guides/wheat-sugar-pulses-export-policy-india/",
+      "note": "A secondary summary whose author says it was last checked against DGFT notifications on 8 December 2026. Used only to flag that sugar policy moved in 2026; the notification itself was not read here."
+    },
+    "eic-qci": {
+      "short": "EIC quality control",
+      "title": "Export Inspection Council: quality control and inspection under the Export (QC&I) Act, 1963",
+      "issuer": "Export Inspection Council",
+      "document_date": null,
+      "url": "https://www.eicindia.gov.in/offerings/quality-control-inspection",
+      "note": "Read 21 December 2026. EIC/EIAs inspect and certify products notified under the Act; the notified-products list is linked from that page."
+    }
+  }
+}

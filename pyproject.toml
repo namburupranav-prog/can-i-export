@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "can-i-export"
+version = "0.1.0"
+description = "What an Indian exporter has to check before quoting: ITC(HS) export policy, policy conditions, MEP, inspection and certification, cited row by row."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["india", "exports", "dgft", "itc-hs", "customs", "trade-compliance"]
+
+[project.scripts]
+can-i-export = "can_i_export.cli:main"
+
+[tool.setuptools]
+packages = ["can_i_export"]
+
+[tool.setuptools.package-data]
+can_i_export = []
